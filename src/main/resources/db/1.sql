@@ -1,0 +1,9 @@
+CREATE TABLE hardware_components(id TEXT PRIMARY KEY, detail TEXT NOT NULL, updated INTEGER NOT NULL);
+CREATE TABLE sensors(id INTEGER PRIMARY KEY, code TEXT NOT NULL UNIQUE, component TEXT NOT NULL REFERENCES hardware_components(id), label TEXT NOT NULL, unit TEXT NOT NULL, source TEXT NOT NULL);
+CREATE TABLE monitoring_sessions(id INTEGER PRIMARY KEY, started INTEGER NOT NULL, finished INTEGER);
+CREATE TABLE sensor_readings(sensor INTEGER NOT NULL REFERENCES sensors(id), recorded INTEGER NOT NULL, value REAL NOT NULL, session INTEGER NOT NULL REFERENCES monitoring_sessions(id), PRIMARY KEY(sensor,recorded,session)) WITHOUT ROWID;
+CREATE TABLE stress_tests(id INTEGER PRIMARY KEY, kind TEXT NOT NULL, started INTEGER NOT NULL, finished INTEGER NOT NULL, reason TEXT NOT NULL);
+CREATE TABLE stress_test_results(test INTEGER PRIMARY KEY REFERENCES stress_tests(id) ON DELETE CASCADE, report TEXT NOT NULL);
+CREATE TABLE alerts(id INTEGER PRIMARY KEY, created INTEGER NOT NULL, level TEXT NOT NULL, message TEXT NOT NULL);
+CREATE TABLE event_logs(id INTEGER PRIMARY KEY, created INTEGER NOT NULL, level TEXT NOT NULL, message TEXT NOT NULL);
+CREATE TABLE settings(key TEXT PRIMARY KEY,value TEXT NOT NULL);

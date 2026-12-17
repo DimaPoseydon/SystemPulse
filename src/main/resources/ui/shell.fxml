@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.image.*?>
+<BorderPane xmlns:fx="http://javafx.com/fxml/1" fx:id="root" styleClass="app">
+  <left>
+    <VBox fx:id="rail" prefWidth="228" styleClass="rail">
+      <HBox alignment="CENTER_LEFT" spacing="11" styleClass="brand">
+        <ImageView fitWidth="34" fitHeight="34" smooth="true"><image><Image url="@mark.png"/></image></ImageView>
+        <Label text="SystemPulse" styleClass="wordmark"/>
+      </HBox>
+      <ScrollPane fitToWidth="true" hbarPolicy="NEVER" VBox.vgrow="ALWAYS">
+        <VBox fx:id="navigation" styleClass="navigation" spacing="3"/>
+      </ScrollPane>
+      <VBox fx:id="foot" spacing="3" styleClass="railFoot"/>
+    </VBox>
+  </left>
+  <center>
+    <VBox fx:id="main" spacing="0">
+      <HBox alignment="CENTER_LEFT" styleClass="header" spacing="10">
+        <Label fx:id="title" styleClass="title"/>
+        <Region HBox.hgrow="ALWAYS"/>
+        <HBox fx:id="tools" spacing="8" alignment="CENTER_RIGHT"/>
+      </HBox>
+      <HBox fx:id="banner" styleClass="banner" alignment="CENTER_LEFT" spacing="12" managed="false" visible="false"/>
+      <ScrollPane fx:id="scroll" fitToWidth="true" hbarPolicy="NEVER" VBox.vgrow="ALWAYS">
+        <VBox fx:id="content" spacing="18" styleClass="contentBox"/>
+      </ScrollPane>
+    </VBox>
+  </center>
+</BorderPane>

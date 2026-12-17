@@ -1,0 +1,34 @@
+[INFO] Tests run: 11, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 9.070 s -- in io.systempulse.stress.SafetyTest
+[INFO] Tests run: 3, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.015 s -- in io.systempulse.hardware.provider.EmbeddedSensorsTest
+[INFO] Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.013 s -- in io.systempulse.hardware.provider.ProcessProviderTest
+[INFO] Tests run: 3, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 2.330 s -- in io.systempulse.PersistenceTest
+[INFO] Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.191 s -- in io.systempulse.controller.PresentationTest
+JavaFX heartbeat: 16 samples, worst FX dispatch 0 ms; 29 sensor samples
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 31.88 s -- in io.systempulse.controller.DesktopTest
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 7.159 s -- in io.systempulse.monitoring.MonitorTest
+[INFO] Tests run: 7, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.324 s -- in io.systempulse.MeasurementTest
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.012 s -- in io.systempulse.LanguageTest
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.261 s -- in io.systempulse.report.ReportMetricTest
+[INFO] Tests run: 5, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.007 s -- in io.systempulse.report.AssessmentTest
+[INFO] Tests run: 44, Failures: 0, Errors: 0, Skipped: 0
+[INFO] BUILD SUCCESS
+Wine 10 x64, Windows Java 21, 60s CPU, 6s other modes, 100% duty, 60s idle polling, one provider stalled for 150s. Physical temperature sensor not available.
+Embedded CPU rows: 11
+CPU assessment CAUTION
+CPU RESULT passed errors [] frames 57 rate 10844.182323286852
+RAM assessment CAUTION
+RAM RESULT passed errors [] frames 6 rate 77344.95892592367
+STABILITY assessment CAUTION
+STABILITY RESULT passed errors [] frames 6 rate 5171.589866359147
+FPU assessment CAUTION
+FPU RESULT passed errors [] frames 6 rate 2009.406579564173
+COMBINED assessment CAUTION
+COMBINED RESULT passed errors [] frames 6 rate 1807.1323292206825
+GPU assessment CAUTION
+GPU RESULT passed errors [] frames 6 rate 8.439165152774207
+Exception in thread "main" io.systempulse.exception.UnsafeTestException: lowSpace
+Initial disk check blocked because free storage was below the required reserve. Identical disk plan repeated after freeing space.
+Embedded CPU rows: 11
+DISK assessment CAUTION
+DISK RESULT passed errors [] frames 6 rate 8814.331932854911
+Wine UI, RU and EN sensor captions and min/average/max readings from a synthetic saved report checked. Language persisted on reopen.

@@ -1,0 +1,26 @@
+.app, .dialog-pane {
+  -bg: #18241F;
+  -card: #21312B;
+  -ink: #E6EFE9;
+  -sub: #A6BBAE;
+  -accent: #A2C6AC;
+  -border: #384E43;
+  -soft: #334C40;
+  -hover: #2C4037;
+  -quiet: #1C2B25;
+  -rail: #1D2D26;
+  -button: #426951;
+  -purple: #BAAACD;
+  -purplebg: #393944;
+  -teal: #8FB6C8;
+  -tealbg: #283E46;
+  -orange: #D8AF81;
+  -orangebg: #423C30;
+  -good: #99C4AB;
+  -okbg: #263D36;
+  -bad: #E5A09D;
+  -badbg: #472F36;
+  -warn: #D8B380;
+  -warnbg: #443930;
+  -danger: #9A4045;
+}

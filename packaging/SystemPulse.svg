@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 128 128">
+  <title>SystemPulse</title>
+  <rect x="3" y="3" width="122" height="122" rx="31" fill="#26263A" stroke="#48475C" stroke-width="2"/>
+  <path fill="#C5B9DC" d="M18 61 39 29Q42 24 49 24H105L93 42H54L41 61Z"/>
+  <path fill="#FAF7EF" d="M110 67 89 99Q86 104 79 104H23L35 86H74L87 67Z"/>
+  <path fill="none" stroke="#E4D9BD" stroke-width="7" stroke-linejoin="round" stroke-linecap="round" d="M23 70H48L59 52 69 76 80 58H105"/>
+</svg>

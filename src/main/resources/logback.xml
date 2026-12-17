@@ -1,0 +1,11 @@
+<configuration>
+ <appender name="LOG" class="ch.qos.logback.core.rolling.RollingFileAppender">
+   <file>${pulse.home:-target/test-home}/logs/SystemPulse.log</file>
+   <rollingPolicy class="ch.qos.logback.core.rolling.SizeAndTimeBasedRollingPolicy">
+     <fileNamePattern>${pulse.home:-target/test-home}/logs/pulse-%d{yyyy-MM-dd}.%i.log.gz</fileNamePattern>
+     <maxFileSize>3MB</maxFileSize><maxHistory>7</maxHistory><totalSizeCap>15MB</totalSizeCap>
+   </rollingPolicy>
+   <encoder><pattern>%date %-5level [%thread] %logger{24} %msg%n</pattern></encoder>
+ </appender>
+ <root level="INFO"><appender-ref ref="LOG"/></root>
+</configuration>
